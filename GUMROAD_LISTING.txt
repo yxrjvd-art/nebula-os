@@ -1,0 +1,411 @@
+═══════════════════════════════════════════════════
+NEBULA OS - GUMROAD LISTING (READY TO PASTE)
+═══════════════════════════════════════════════════
+
+This file contains everything you need to publish Nebula OS on Gumroad.
+Copy each section into the matching field on your Gumroad product page.
+
+
+═══════════════════════════════════════════════════
+SECTION 1: PRODUCT TITLE
+═══════════════════════════════════════════════════
+
+Nebula OS — Premium AI Agent Platform Template (Next.js 15)
+
+
+═══════════════════════════════════════════════════
+SECTION 2: PRODUCT SUBTITLE / TAGLINE
+═══════════════════════════════════════════════════
+
+The agency-grade marketing template for AI startups. Ship a $50K-quality site this weekend.
+
+
+═══════════════════════════════════════════════════
+SECTION 3: PRODUCT DESCRIPTION (LONG)
+═══════════════════════════════════════════════════
+
+Most AI startup templates look like a Bootstrap leftover.
+
+Nebula OS is different.
+
+Built to match the visual language of Linear, Vercel, and Anthropic, this is the template AI founders actually want. Ten production-ready pages. Cinematic scroll animations. Custom magnetic cursor. Bento grids. Smooth as silk.
+
+No fluff. No filler sections. No AI-looking gradients. Just a clean, premium, fast template you can ship in 48 hours and clients will pay $20K for.
+
+If you are launching an AI product and you want it to look like a Series A startup on day one, this is your template.
+
+
+WHAT YOU GET:
+
+10 production-ready pages
+Home, About, Product, Pricing, Blog, Blog Article, Contact, FAQ, Changelog, Terms, Privacy, 404. Every page is fully designed, not placeholder pages.
+
+25+ premium components
+Hero with 3D-style orb visual, animated bento grid, scroll-pinned product demo, testimonials wall, pricing comparison, accordion FAQ, custom 404, and more.
+
+Cinematic animations
+Lenis smooth scroll. Framer Motion variants for everything. Custom magnetic cursor. Scroll-triggered text reveals. Stagger animations on every section.
+
+Real working code
+Next.js 15 with App Router. React 19. TypeScript throughout. Tailwind CSS with full design tokens. Clean, commented, production-grade.
+
+One-file content editing
+All copy lives in a single content.ts file. Change one file, your whole site updates. No hunting through components.
+
+Fully responsive
+Desktop, tablet, mobile. Tested across all major browsers.
+
+Dark mode native
+Designed from the ground up for dark mode. No after-thought switching.
+
+Lighthouse 95+
+Built for performance. Lazy loading, optimized fonts, minimal JS.
+
+
+WHO IS THIS FOR:
+
+AI startup founders launching their product
+YC-backed AI companies that need a premium site fast
+Indie hackers shipping LLM wrappers and AI tools
+Agencies building sites for AI clients (use it 10 times, charge $5K per project)
+Developers launching on Product Hunt
+Anyone tired of generic SaaS templates
+
+
+WHAT MAKES THIS DIFFERENT:
+
+This is not a Bootstrap template with a dark mode toggle.
+
+This was built by a designer who has shipped sites for funded startups, using the same tools and patterns that real product teams ship to production. Every animation has intent. Every spacing decision follows a system. The result feels expensive because it was designed to be.
+
+
+TECH STACK:
+
+Next.js 15
+React 19
+TypeScript
+Tailwind CSS
+Framer Motion
+GSAP
+Lenis (smooth scroll)
+React Three Fiber
+Lucide React
+
+
+WHAT IS INCLUDED IN YOUR DOWNLOAD:
+
+Full Next.js source code (ready to deploy)
+Complete component library
+Documentation (setup, customization, deployment guide)
+Commercial license (use on unlimited projects)
+Future updates (free for life)
+
+
+SETUP IN 60 SECONDS:
+
+1. Download the zip
+2. Run npm install
+3. Run npm run dev
+4. Open lib/content.ts and edit your copy
+5. Deploy to Vercel with one click
+
+
+REQUIREMENTS:
+
+Node.js 18.17 or higher
+Basic familiarity with the command line
+That is it. You do not need to be a senior developer.
+
+
+REFUND POLICY:
+
+14-day refund window. If it does not work for you, email us and we will refund. No questions.
+
+
+SUPPORT:
+
+Email support included. We reply within 24 hours.
+
+
+LIVE DEMO:
+
+[Add your live demo URL here once deployed]
+
+
+═══════════════════════════════════════════════════
+SECTION 4: KEY FEATURES (BULLET LIST)
+═══════════════════════════════════════════════════
+
+✓ 10 fully designed pages
+✓ 25+ premium components
+✓ Built with Next.js 15 + React 19
+✓ TypeScript throughout
+✓ Tailwind CSS with custom design tokens
+✓ Framer Motion + GSAP animations
+✓ Lenis smooth scroll
+✓ Custom magnetic cursor
+✓ Animated bento grid feature section
+✓ Scroll-pinned interactive product demo
+✓ Animated stats counter
+✓ Logo marquee
+✓ Testimonials masonry
+✓ Three-tier pricing with comparison
+✓ Animated accordion FAQ
+✓ Custom 404 page
+✓ Blog system with article template
+✓ Changelog template
+✓ Legal page layouts (Terms, Privacy)
+✓ Fully responsive (mobile, tablet, desktop)
+✓ Dark mode native
+✓ SEO-ready with metadata
+✓ Lighthouse 95+
+✓ One-file content editing
+✓ Production-ready code
+✓ Lifetime free updates
+✓ Email support included
+✓ Commercial use license
+
+
+═══════════════════════════════════════════════════
+SECTION 5: PRODUCT TAGS
+═══════════════════════════════════════════════════
+
+nextjs template, ai saas template, ai startup template, framer motion template, premium website template, react template, tailwind template, gsap template, agency template, dark mode template, saas landing page, premium nextjs, nextjs 15, ai agent template
+
+
+═══════════════════════════════════════════════════
+SECTION 6: SEO KEYWORDS
+═══════════════════════════════════════════════════
+
+premium ai saas template, next js ai startup template, anthropic style template, linear style template, framer motion saas template, ai agent landing page template, premium nextjs template, agency website template 2026, vercel style template, dark mode saas template
+
+
+═══════════════════════════════════════════════════
+SECTION 7: PRICING OPTIONS
+═══════════════════════════════════════════════════
+
+OPTION 1: SINGLE TIER
+
+Price: $249
+Description: Full template, lifetime updates, email support, commercial license.
+
+
+OPTION 2: THREE-TIER (RECOMMENDED)
+
+Tier 1 - Standard ($249)
+- Full Next.js template source code
+- All 10 pages and 25+ components
+- Lifetime updates
+- Email support
+- Commercial license
+
+Tier 2 - Plus ($349)
+- Everything in Standard
+- Figma design file (all pages and components)
+- Tailwind design token reference doc
+
+Tier 3 - Founder ($497)
+- Everything in Plus
+- 1-hour video consultation (Zoom or Google Meet)
+- Personalized customization advice
+- Priority email support for 30 days
+
+
+═══════════════════════════════════════════════════
+SECTION 8: SCREENSHOTS & PREVIEW IMAGES
+═══════════════════════════════════════════════════
+
+Capture and upload these to Gumroad in this order:
+
+1. THUMBNAIL (1280x720 or 16:9)
+   Hero section on a dark background with the animated orb visible
+   Bold "NEBULA OS" wordmark
+   Small badge: "Next.js + Framer Motion + GSAP"
+   Subtle grain texture
+
+2. SCREENSHOT 1: Hero
+   Full hero section with subtle aurora gradient and orb
+
+3. SCREENSHOT 2: Bento Features Grid
+   Show the asymmetric grid layout
+
+4. SCREENSHOT 3: Product Demo
+   The scroll-pinned product demo with terminal visual
+
+5. SCREENSHOT 4: Use Cases
+   Three-column use case grid
+
+6. SCREENSHOT 5: Testimonials
+   The masonry testimonial wall
+
+7. SCREENSHOT 6: Pricing
+   Three-tier pricing with highlighted middle plan
+
+8. SCREENSHOT 7: Blog Page
+   Featured article hero + grid below
+
+9. SCREENSHOT 8: Blog Article
+   Full article view with reading progress bar
+
+10. SCREENSHOT 9: Mobile Responsive
+    Three iPhone screens side by side: hero, features, pricing
+
+11. SCREENSHOT 10: 404 Page
+    The custom 404 with animated gradient
+
+12. ANIMATED PREVIEW (GIF or MP4)
+    Scrolling through the homepage showing all animations
+    This is the highest-impact preview asset
+
+
+═══════════════════════════════════════════════════
+SECTION 9: CALL-TO-ACTION BUTTON
+═══════════════════════════════════════════════════
+
+Get Nebula OS — $249
+
+(or for three-tier: "Choose your tier")
+
+
+═══════════════════════════════════════════════════
+SECTION 10: FAQ SECTION (FOR PRODUCT PAGE)
+═══════════════════════════════════════════════════
+
+Q: Do I need to know how to code?
+A: Basic familiarity helps. The setup is one command. To customize, you only need to edit a single content file. For deeper changes, basic React knowledge is enough.
+
+Q: Can I use this for client work?
+A: Yes. The license covers unlimited personal and client projects. Use it on 100 client sites if you want.
+
+Q: Do I get the Figma file?
+A: Available in the Plus and Founder tiers.
+
+Q: Can I get a refund?
+A: Yes, within 14 days, no questions asked.
+
+Q: Do updates cost extra?
+A: No. All future updates are free for life.
+
+Q: Is there support?
+A: Yes. Email support for setup and customization questions. The Founder tier includes a 1-hour consultation.
+
+Q: What hosting does this work with?
+A: Any Next.js host: Vercel (recommended), Netlify, Cloudflare Pages, AWS Amplify, or self-hosted.
+
+Q: Can I sell it as a template myself?
+A: No. The license prohibits redistributing or reselling the template files.
+
+Q: What Node version do I need?
+A: Node.js 18.17 or higher.
+
+Q: Is the 3D scene heavy on performance?
+A: No. It uses a CSS-based gradient orb rather than full Three.js for the homepage hero, keeping Lighthouse scores high.
+
+
+═══════════════════════════════════════════════════
+SECTION 11: SOCIAL MEDIA LAUNCH POSTS
+═══════════════════════════════════════════════════
+
+X / TWITTER (LAUNCH POST):
+
+Just launched Nebula OS.
+
+A premium Next.js template for AI startups, built to match the visual language of Linear, Vercel, and Anthropic.
+
+10 pages. 25+ components. Cinematic animations. Production-ready.
+
+$249 on Gumroad. Lifetime updates. Built once, ship 100 times.
+
+[link]
+
+
+X / TWITTER (FEATURE THREAD):
+
+Why I built Nebula OS (a thread)
+
+Every AI startup needs a premium site.
+Every existing template looks the same.
+Bootstrap leftovers. Generic gradients. Lifeless.
+
+So I built the one I wanted to use.
+
+🧵👇
+
+[Thread continues with feature highlights]
+
+
+LINKEDIN POST:
+
+Just shipped Nebula OS — a premium Next.js template for AI startup teams.
+
+After working with AI companies and seeing the same problem (great product, generic-looking site), I built the template I wished existed.
+
+What is included:
+→ 10 production-ready pages
+→ 25+ premium components
+→ Cinematic scroll animations
+→ Custom magnetic cursor
+→ Full responsive design
+
+Built with Next.js 15, Tailwind, Framer Motion, GSAP, and Lenis.
+
+If your team is launching an AI product, this saves 200+ hours.
+
+Link in the first comment.
+
+
+═══════════════════════════════════════════════════
+SECTION 12: AFTER-PURCHASE EMAIL
+═══════════════════════════════════════════════════
+
+SUBJECT: Welcome to Nebula OS
+
+Hey [first name],
+
+You just bought Nebula OS. Here is what to do next.
+
+1. Download the zip from your Gumroad library
+2. Read README.md (5 minute setup)
+3. Open lib/content.ts to customize your copy
+4. Run npm install and npm run dev
+5. Deploy to Vercel when you are ready
+
+If you hit anything, reply to this email. We respond within 24 hours.
+
+A few quick favors that help us:
+
+→ Tweet a screenshot of your finished site and tag us
+→ If you like the template, leave a review on Gumroad
+→ Tell one friend building an AI product about it
+
+Thanks for trusting us with your launch.
+
+Happy shipping,
+[Your name]
+support@nebula-os.com
+
+
+═══════════════════════════════════════════════════
+SECTION 13: WHY THIS PRICE
+═══════════════════════════════════════════════════
+
+For your own reference (do not paste on Gumroad):
+
+WHY $249 WORKS:
+
+Below the $300 SaaS impulse-buy threshold for founders
+Above the $50-$99 "cheap template" perception
+Sits in the same range as premium templates from Tailwind UI ($299), Framer templates ($89-$199), and Webflow templates ($149-$249)
+Justified by 10 pages, 25+ components, and lifetime updates
+AI founders with funding spend 10x this on Figma plugins
+
+UPSELLS THAT BOOST AVERAGE ORDER VALUE:
+
+Figma file (+$100): 30% of buyers will take this
+1-hour consultation (+$249): 5% of buyers will take this
+Bundle with future templates (+$200): Re-engage past buyers
+
+
+═══════════════════════════════════════════════════
+END OF GUMROAD LISTING CONTENT
+═══════════════════════════════════════════════════
